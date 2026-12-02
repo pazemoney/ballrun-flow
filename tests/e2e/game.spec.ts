@@ -361,10 +361,9 @@ test('onde jogar e créditos: site, APK, IPA e redes oficiais da Flow', async ({
   await page.locator('.menu [data-act=credits]').click();
   await expect(page.locator('.overlay')).toContainText('empresa de software');
   await expect(page.locator('.overlay')).toContainText('tempo livre');
-  await expect(page.getByTestId('social-tiktok')).toContainText('@flowgroupbr');
   await expect(page.getByTestId('social-insta')).toContainText('@flowgroup.br');
   await expect(page.getByTestId('social-whats')).toBeVisible();
-  await expect(page.getByTestId('link-tiktok')).toContainText('@flowgroupbr');
+  await expect(page.locator('[data-act=tiktok]')).toHaveCount(0);
   expect(errors).toEqual([]);
 });
 

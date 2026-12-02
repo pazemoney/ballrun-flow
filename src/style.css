@@ -264,6 +264,7 @@ svg.lock { width: 0.95em; height: 0.95em; vertical-align: -0.1em; }
 .links { flex-wrap: wrap; }
 .links button { padding: 10px 12px; }
 .social { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.social button:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .social button { display: flex; align-items: center; gap: 10px; padding: 10px 12px; min-height: 52px; border-radius: 12px; border: 1px solid var(--line); background: rgba(255,255,255,0.04); color: #fff; text-align: left; font-weight: 800; font-size: 13px; transition: transform .15s ease, background .15s ease; }
 .social button:active { transform: scale(0.96); background: rgba(255,255,255,0.1); }
 .social svg { width: 22px; height: 22px; flex-shrink: 0; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
@@ -313,8 +314,8 @@ svg.lock { width: 0.95em; height: 0.95em; vertical-align: -0.1em; }
   .menu.enter .menu-inner > *, .menu.enter .title h1, .title h1, .play, .play::after, .card.diff .face, .diff-name, .overlay:not(.hidden) , .overlay:not(.hidden) .sheet { animation: none !important; }
 }
 .skins > * { min-width: 0; } .skin .ab { max-width: 100%; }
-/* links da Flow: site em cima, Instagram e TikTok lado a lado, todos no mesmo padrão (ícone + endereço) */
-.links { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+/* links da Flow: site e Instagram, um por linha, no mesmo padrão (ícone + endereço) */
+.links { display: grid; grid-template-columns: 1fr; gap: 10px; }
 .links button { justify-content: center; min-width: 0; }
 .links button:first-child { grid-column: 1 / -1; }
 .links span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }

@@ -1,5 +1,5 @@
 import { AudioEngine } from '../audio/audio';
-import { DOWNLOADS, SITE_URL, SITE_LABEL, APP_VERSION, WHATSAPP_URL, INSTAGRAM_URL, INSTAGRAM_LABEL, GAME_URL, TIKTOK_URL, TIKTOK_LABEL } from '../config';
+import { DOWNLOADS, SITE_URL, SITE_LABEL, APP_VERSION, WHATSAPP_URL, INSTAGRAM_URL, INSTAGRAM_LABEL, GAME_URL } from '../config';
 import { InputController } from '../core/input';
 import { FixedLoop } from '../core/loop';
 import { randomSeed } from '../core/rng';
@@ -729,7 +729,6 @@ export class App {
         <div class="links">
           <button data-act="site" data-testid="link-site">${ICON.globe}<span>${SITE_LABEL}</span></button>
           <button data-act="insta" data-testid="link-insta">${ICON.insta}<span>${INSTAGRAM_LABEL}</span></button>
-          <button data-act="tiktok" data-testid="link-tiktok">${ICON.tiktok}<span>${TIKTOK_LABEL}</span></button>
         </div>
         ${dlRow}
         <div class="footer">
@@ -1178,7 +1177,6 @@ export class App {
   private socialRow(): string {
     return `<div class="social">
       <button data-act="insta" data-testid="social-insta">${ICON.insta}<span>Instagram<small>${INSTAGRAM_LABEL}</small></span></button>
-      <button data-act="tiktok" data-testid="social-tiktok">${ICON.tiktok}<span>TikTok<small>${TIKTOK_LABEL}</small></span></button>
       <button data-act="whats" data-testid="social-whats">${ICON.whats}<span>WhatsApp<small>(27) 99278-5043</small></span></button>
       <button data-act="site" data-testid="social-site">${ICON.globe}<span>Site<small>${SITE_LABEL}</small></span></button>
     </div>`;
@@ -1321,9 +1319,6 @@ export class App {
         break;
       case 'insta':
         void openExternal(INSTAGRAM_URL);
-        break;
-      case 'tiktok':
-        void openExternal(TIKTOK_URL);
         break;
       case 'achievements':
         this.showAchievements();

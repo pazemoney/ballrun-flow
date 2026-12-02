@@ -121,6 +121,6 @@ O pedido citou `https://flowgroup.site`, que não responde. Usei o site oficial 
 - **Cores**: FÁCIL verde, MÉDIO amarelo, DIFÍCIL vermelho, EXTREMO roxo com chifrinhos.
 - **Velocidades iniciais**: 34 / 47 / 61 / 77 km/h; intervalo entre fileiras 2,0 / 1,45 / 1,1 / 0,9 s.
 - **Sombra**: some quando a bola cai abaixo da pista (antes crescia).
-- **Créditos e redes**: Instagram @flowgroup.br, TikTok @flowgroupbr (verificado: bio aponta para flowgroupbr.site), WhatsApp, site.
+- **Créditos e redes**: Instagram @flowgroup.br, WhatsApp, site.
 - **Onde jogar**: site, APK e IPA no mesmo menu; o CI grava os instaladores em `downloads/` e a Vercel os serve.
 - **Equilíbrio**: 73 itens à venda somam 2.790 moedas; partida rende ~3 moedas/km; 500 conquistas somam 4.981 moedas. Liberar a loja leva dias de jogo; 100% das conquistas exige dezenas de horas (1.000 km rolados, 50 h jogadas) e algumas são de lenda.

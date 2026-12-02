@@ -16,7 +16,7 @@ No iPhone sem instalador: abra o site no Safari › Compartilhar › **Adicionar
 
 Os três são o **mesmo jogo** (mesma base de código): pista, 52 bolas com poderes, 50 rastros, 500 conquistas, recordes e créditos iguais. A versão de cada arquivo está em [`downloads/VERSAO.txt`](downloads/VERSAO.txt).
 
-**Siga a Flow:** [Instagram @flowgroup.br](https://www.instagram.com/flowgroup.br/) · [TikTok @flowgroupbr](https://www.tiktok.com/@flowgroupbr) · [WhatsApp](https://wa.me/5527992785043) · [flowgroupbr.site](https://flowgroupbr.site)
+**Siga a Flow:** [Instagram @flowgroup.br](https://www.instagram.com/flowgroup.br/) · [WhatsApp](https://wa.me/5527992785043) · [flowgroupbr.site](https://flowgroupbr.site)
 
 ## Como o repositório publica tudo
 
